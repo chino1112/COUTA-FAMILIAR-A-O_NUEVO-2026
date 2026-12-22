@@ -197,8 +197,8 @@
       "name": "Marilyn",
       "pending": false,
       "payments": [
-        false,
-        false,
+        true,
+        true,
         false,
         false,
         false,
